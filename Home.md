@@ -5,3 +5,5 @@ Importamos el archivo.
 
 Desde el main.kt ejecutamos el programa
 
+[Clase Dron](https://github.com/entornosOscarMoreno/entornosOscar/wiki/Clase-Dron)
+[Clase Orden y herencias](https://github.com/entornosOscarMoreno/entornosOscar/wiki/Guia-clase-Orden-y-sus-herencias:)
